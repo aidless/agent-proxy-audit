@@ -87,3 +87,5 @@ jobs:
               print("JSON", b)
           sys.exit(1 if bad else 0)
           PY
+      - name: Check quoted cells and committed pilot rows
+        run: python3 scripts/check_index.py
